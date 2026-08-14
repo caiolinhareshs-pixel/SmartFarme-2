@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Paleta de cores da SmartFarme (ver seção 7 do PROJETO.md) */
+:root {
+  --color-verde-escuro: #1b2e1f;
+  --color-verde: #2f5d3a;
+  --color-folha: #8fa83f;
+  --color-terra: #c4531a;
+  --color-laranja: #e8a317;
+  --color-vermelho: #a82d14;
+  --color-osso: #f0ede4;
+  --color-papel: #fbfaf6;
+  --color-linha: #d6d1c2;
+
+  --background: var(--color-osso);
+  --foreground: var(--color-verde-escuro);
+}
+
+/* Registra as cores e fontes como utilitários do Tailwind (v4 usa CSS, não tailwind.config.js) */
+@theme inline {
+  --color-verde-escuro: var(--color-verde-escuro);
+  --color-verde: var(--color-verde);
+  --color-folha: var(--color-folha);
+  --color-terra: var(--color-terra);
+  --color-laranja: var(--color-laranja);
+  --color-vermelho: var(--color-vermelho);
+  --color-osso: var(--color-osso);
+  --color-papel: var(--color-papel);
+  --color-linha: var(--color-linha);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-display: var(--font-archivo-black);
+  --font-sans: var(--font-archivo);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
